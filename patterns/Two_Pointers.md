@@ -35,3 +35,7 @@ By eliminating redundant comparisons, it reduces brute-force $O(n^2)$ nested sca
 - You are given **two sorted arrays** with extra buffer space at the end of one of them (a strong signal for **reverse/right-to-left** two pointers).
 #### Problem links
 * [88. Merge Sorted Array](../problems/88.Merge_sorted_arrays.md) — Reverse two-pointer in-place merge
+* [27. Remove Element](../problems/27.Remove_Element.md) — Two pointers at opposite sides of array
+* [26. Remove Duplicates from sorted array](../problems/26.RemoveDuplicatesfromSortedArray) — Two pointers - slow and fast
+* [80. Remove Duplicates from sorted array 11](../problems/80.Remove_Duplicates_from_Sorted_Array_II) -- Two pointers with a counter to count consecutive repeats. Each duplicate can only repeat at most twice.
+* 
