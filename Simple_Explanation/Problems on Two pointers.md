@@ -1,6 +1,6 @@
 [← Go to Pattern](../patterns/Two_Pointers.md)
 
-### Remove Duplicates from sorted array
+### 26.Remove Duplicates from sorted array
 [26. Remove Duplicates from sorted array](../problems/26.RemoveDuplicatesfromSortedArray) — Two pointers - slow and fast
 #### Explanation
 To start, our goal is to modify the array in-place to remove all duplicates, keeping the remaining elements sorted. I use a two-pointer approach: a slow pointer tracks the position of the last unique value, while a fast runner scans ahead. Whenever the fast runner finds a new distinct value, I advance the slow pointer and copy that value over, finally returning the slow pointer's index plus one for the new length.

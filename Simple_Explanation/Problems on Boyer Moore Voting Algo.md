@@ -1,3 +1,4 @@
+[← Go to Pattern](../patterns/Boyer_Moore_Voting_(Pairwise_Cancellation).md)
 ###  169.Majority_Element
 [169. Majority Element](../problems/169.Majority_Element)
 #### Explanation
