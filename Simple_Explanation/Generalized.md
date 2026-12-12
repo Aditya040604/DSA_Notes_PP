@@ -8,7 +8,7 @@ The logic involves tracking a starting point and a counter. As I jump through in
 
 ### 121. Best Time to Buy and Sell Stock
 [121. Best Time to Buy and Sell Stock](../problems/121.Best_Time_to_Buy_and_Sell_Stock.md)
-#### Explanation
+##### Explanation
 To start, our goal is to find the maximum profit from a single transaction given an array of daily stock prices.
 For the mechanism, I use a one-pass approach tracking the minimum price seen so far.
 The logic involves iterating through the prices; if the current price is lower, I update the minimum, otherwise I calculate the potential profit and update the maximum profit if it exceeds the current best.
@@ -30,3 +30,4 @@ This runs in $O(n)$ time since we only scan the array once, and $O(1)$ space sin
 [Jump Game](../problems/55.Jump_Game)
 #### Explanation
 To check if we can reach the last index, I'll track the `farthest` index we can reach as we iterate from left to right. At each index `i`, if `i` is greater than `farthest`, it means we couldn't reach this spot—usually because of zeros along the way—so we return `False`. Otherwise, we expand `farthest` using `i + nums[i]`, and if it reaches or passes the last index, we can return `True` right away. This takes $O(n)$ time and $O(1)$ space.
+

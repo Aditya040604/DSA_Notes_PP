@@ -38,4 +38,3 @@ By eliminating redundant comparisons, it reduces brute-force $O(n^2)$ nested sca
 * [27. Remove Element](../problems/27.Remove_Element.md) — Two pointers at opposite sides of array
 * [26. Remove Duplicates from sorted array](../problems/26.RemoveDuplicatesfromSortedArray) — Two pointers - slow and fast
 * [80. Remove Duplicates from sorted array 11](../problems/80.Remove_Duplicates_from_Sorted_Array_II) -- Two pointers with a counter to count consecutive repeats. Each duplicate can only repeat at most twice.
-* 
